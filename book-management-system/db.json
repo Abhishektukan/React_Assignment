@@ -1,0 +1,58 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Classic Fiction",
+      "year": 1925,
+      "description": "A story of the fabulously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan.",
+      "coverColor": "#2d6a4f"
+    },
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Classic Fiction",
+      "year": 1960,
+      "description": "The unforgettable novel of a childhood in a sleepy Southern town and the crisis of conscience that rocked it.",
+      "coverColor": "#6b3a2a"
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Science Fiction",
+      "year": 1965,
+      "description": "Set in the distant future amidst a feudal interstellar society, Dune tells the story of young Paul Atreides.",
+      "coverColor": "#b5451b"
+    },
+    {
+      "id": "4",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian",
+      "year": 1949,
+      "description": "A dystopian social science fiction novel and cautionary tale about the dangers of totalitarianism.",
+      "coverColor": "#1a1a2e"
+    },
+    {
+      "id": "5",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "genre": "Fantasy",
+      "year": 2007,
+      "description": "The riveting first-person narrative of Kvothe, a notorious wizard from a legendary family of performers.",
+      "coverColor": "#4a1942"
+    },
+    {
+      "id": "6",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "genre": "Non-Fiction",
+      "year": 2011,
+      "description": "A brief history of humankind, exploring how Homo sapiens came to dominate the world.",
+      "coverColor": "#2c4a6e"
+    }
+  ]
+}
